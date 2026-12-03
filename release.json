@@ -1,14 +1,14 @@
 {
-  "version": "0.45.0",
-  "tag": "v0.45.0",
+  "version": "0.46.1",
+  "tag": "v0.46.1",
   "systems": {
     "x86_64-linux": {
-      "url": "https://github.com/remcostoeten/dora/releases/download/v0.45.0/Dora_0.45.0_amd64.deb",
-      "sha256": "b21eada358d32f6e4c3f36fcc6ab7618493ebab45cb2b4686ccbf112d1946ebe"
+      "url": "https://github.com/remcostoeten/dora/releases/download/v0.46.1/Dora_0.46.1_amd64.deb",
+      "sha256": "6f021ce18481a5d46f96663de110f54861c722e3a3f8e8b6fb56c4c316ffc873"
     },
     "aarch64-linux": {
-      "url": "https://github.com/remcostoeten/dora/releases/download/v0.45.0/Dora_0.45.0_arm64.deb",
-      "sha256": "c047d2d01d1abdf1f4c977053e2c596ee56fd252cd5a99e485e2ff386709ee33"
+      "url": "https://github.com/remcostoeten/dora/releases/download/v0.46.1/Dora_0.46.1_arm64.deb",
+      "sha256": "c795198247552dcf46d289655b29dfdc31e3ff3689f777d46cf7ff8afe8e62a4"
     }
   }
 }
