@@ -1,16 +1,16 @@
 {
-    "version": "0.47.0",
+    "version": "0.48.0",
     "description": "Free, open source database client for PostgreSQL, MySQL, SQLite, libSQL, D1 and DuckDB",
     "homepage": "https://github.com/remcostoeten/dora",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/remcostoeten/dora/releases/download/v0.47.0/Dora_0.47.0_x64-setup.exe#/dl.7z",
-            "hash": "cde0957b51a78fb8db92ed026aa26fa34ded50889decccc3b12c02866bdb1e66"
+            "url": "https://github.com/remcostoeten/dora/releases/download/v0.48.0/Dora_0.48.0_x64-setup.exe#/dl.7z",
+            "hash": "95e227e1df5abe227d57fde2d7df7ee27996ef0c247ad36f27e575a41bfce1ee"
         },
         "arm64": {
-            "url": "https://github.com/remcostoeten/dora/releases/download/v0.47.0/Dora_0.47.0_arm64-setup.exe#/dl.7z",
-            "hash": "5ad574b7b15eddc04c104d08337ad9ce2f61b9a44d8e1de7f9043203370acc56"
+            "url": "https://github.com/remcostoeten/dora/releases/download/v0.48.0/Dora_0.48.0_arm64-setup.exe#/dl.7z",
+            "hash": "972fa03e653b894a80c129756cf0d9a3dc3436c9b31b2cb6ecc1dbee1909bec5"
         }
     },
     "post_install": [
